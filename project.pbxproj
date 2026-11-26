@@ -1,0 +1,340 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		931FE4AEFFC172286F0BEAA5 = {isa = PBXBuildFile; fileRef = B6F1A1B84B44849F2A512D61; };
+		7AC3AC62A3F7C58039B3165D = {isa = PBXBuildFile; fileRef = 2FD06F82497D5D73D5A027E8; };
+		6DB01D845AAB2712D0FBEA6D = {isa = PBXBuildFile; fileRef = 20CA8275530EE057EF0487E4; };
+		35A1E6BD3C10F5CC23730AFB = {isa = PBXBuildFile; fileRef = F2E2C8D04511D446735525AC; };
+		E9D82702877D310E21A0451D = {isa = PBXBuildFile; fileRef = 377848150B9A322C718DBA18; };
+		CB0F4D0E80E7175E38938EB8 = {isa = PBXBuildFile; fileRef = 352550DE9D7B3770C63123B2; };
+		7B72246F7C86650FE825E366 = {isa = PBXBuildFile; fileRef = A055BF44420045350A136FFA; };
+		6544F9BFAD15E0956A31B311 = {isa = PBXBuildFile; fileRef = 44187E6755813E5ED95C3AD2; };
+		877F8CA75228B4701708ABC7 = {isa = PBXBuildFile; fileRef = 7D2C94BCB799F437734D6EAE; };
+		6E71BC0F88231D5DBA3981EF = {isa = PBXBuildFile; fileRef = 10F22AD3FC3460D58482B991; };
+		F58E7D0AB72F70EA3ECAA392 = {isa = PBXBuildFile; fileRef = F18911C0B4821CEAB7A4FDDE; };
+		CD8BA8220B8EF81F75CD2943 = {isa = PBXBuildFile; fileRef = 3026E8ED606B8D5D96DC0D34; };
+		53EBC7E9E8D4FD59C2F18915 = {isa = PBXBuildFile; fileRef = CB49E283B88614C1E0B81754; };
+		1EA90231C92CB4A4B2EB4ED8 = {isa = PBXBuildFile; fileRef = 8DE1212644E0FC7AA59AC0F4; };
+		EDCAEB0415D1DFDFE5232EF7 = {isa = PBXBuildFile; fileRef = 7657EE23CC8EEB739B6ECF6F; };
+		15DCEACAA3372188146C548E = {isa = PBXBuildFile; fileRef = C1F0D8B2D9EF09C62BF078B5; };
+		F9D0014D048706C5D4F695A0 = {isa = PBXBuildFile; fileRef = 89EFA2A972DD69632EC339FF; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B6F1A1B84B44849F2A512D61 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineMusicApp.swift; sourceTree = "<group>"; };
+		2FD06F82497D5D73D5A027E8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
+		20CA8275530EE057EF0487E4 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMetadataReader.swift; sourceTree = "<group>"; };
+		F2E2C8D04511D446735525AC = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
+		377848150B9A322C718DBA18 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectDownload.swift; sourceTree = "<group>"; };
+		352550DE9D7B3770C63123B2 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileStore.swift; sourceTree = "<group>"; };
+		A055BF44420045350A136FFA = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportController.swift; sourceTree = "<group>"; };
+		44187E6755813E5ED95C3AD2 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryService.swift; sourceTree = "<group>"; };
+		7D2C94BCB799F437734D6EAE = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetadataService.swift; sourceTree = "<group>"; };
+		10F22AD3FC3460D58482B991 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditTrackView.swift; sourceTree = "<group>"; };
+		F18911C0B4821CEAB7A4FDDE = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportView.swift; sourceTree = "<group>"; };
+		3026E8ED606B8D5D96DC0D34 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		CB49E283B88614C1E0B81754 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingView.swift; sourceTree = "<group>"; };
+		8DE1212644E0FC7AA59AC0F4 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistsView.swift; sourceTree = "<group>"; };
+		7657EE23CC8EEB739B6ECF6F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		C1F0D8B2D9EF09C62BF078B5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		89EFA2A972DD69632EC339FF = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BCF323911F798867CD486702 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7E2D03BE509BE1E043353B82 = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OfflineMusic.entitlements; sourceTree = "<group>"; };
+		0B8FE8C58B23D2288819C897 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OfflineMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FD4B53768B1618CC75DD100A = {
+			isa = PBXGroup;
+			children = (
+				B6F1A1B84B44849F2A512D61,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8410F5608A7907BCDA787BE4 = {
+			isa = PBXGroup;
+			children = (
+				2FD06F82497D5D73D5A027E8,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7F2B2D979124D3C0ACC3A831 = {
+			isa = PBXGroup;
+			children = (
+				20CA8275530EE057EF0487E4,,
+				F2E2C8D04511D446735525AC,,
+				377848150B9A322C718DBA18,,
+				352550DE9D7B3770C63123B2,,
+				A055BF44420045350A136FFA,,
+				44187E6755813E5ED95C3AD2,,
+				7D2C94BCB799F437734D6EAE,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8ED6C0FD8C23B473263C95C6 = {
+			isa = PBXGroup;
+			children = (
+				10F22AD3FC3460D58482B991,,
+				F18911C0B4821CEAB7A4FDDE,,
+				3026E8ED606B8D5D96DC0D34,,
+				CB49E283B88614C1E0B81754,,
+				8DE1212644E0FC7AA59AC0F4,,
+				7657EE23CC8EEB739B6ECF6F,,
+				C1F0D8B2D9EF09C62BF078B5,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7EE2C29B40E79C338C723C7D = {
+			isa = PBXGroup;
+			children = (
+				89EFA2A972DD69632EC339FF,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D8DBA3F9900DD17689CA0C4D = {
+			isa = PBXGroup;
+			children = (
+				FD4B53768B1618CC75DD100A,,
+				8410F5608A7907BCDA787BE4,,
+				7F2B2D979124D3C0ACC3A831,,
+				8ED6C0FD8C23B473263C95C6,,
+				7EE2C29B40E79C338C723C7D,,
+				BCF323911F798867CD486702,,
+				7E2D03BE509BE1E043353B82,
+			);
+			path = OfflineMusic;
+			sourceTree = "<group>";
+		};
+		A8CBE22D73EBCC4E5F27B59C = {
+			isa = PBXGroup;
+			children = (
+				0B8FE8C58B23D2288819C897,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2B731CEFC6751AAE0EC69B98 = {
+			isa = PBXGroup;
+			children = (
+				D8DBA3F9900DD17689CA0C4D,,
+				A8CBE22D73EBCC4E5F27B59C,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9150498069B5DCF7272312D9;
+			buildPhases = (
+				F2AB5FB218DA8B84623F4557,
+				4F6F5CC3FCCF73F75AE9CCF4,
+				55B558C7EF820E6E00E5993B,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OfflineMusic;
+			productName = OfflineMusic;
+			productReference = 0B8FE8C58B23D2288819C897;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 01076EBF22530E406F54B419;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2B731CEFC6751AAE0EC69B98;
+			productRefGroup = A8CBE22D73EBCC4E5F27B59C;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55B558C7EF820E6E00E5993B = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9D0014D048706C5D4F695A0,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2AB5FB218DA8B84623F4557 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				931FE4AEFFC172286F0BEAA5,,
+				7AC3AC62A3F7C58039B3165D,,
+				6DB01D845AAB2712D0FBEA6D,,
+				35A1E6BD3C10F5CC23730AFB,,
+				E9D82702877D310E21A0451D,,
+				CB0F4D0E80E7175E38938EB8,,
+				7B72246F7C86650FE825E366,,
+				6544F9BFAD15E0956A31B311,,
+				877F8CA75228B4701708ABC7,,
+				6E71BC0F88231D5DBA3981EF,,
+				F58E7D0AB72F70EA3ECAA392,,
+				CD8BA8220B8EF81F75CD2943,,
+				53EBC7E9E8D4FD59C2F18915,,
+				1EA90231C92CB4A4B2EB4ED8,,
+				EDCAEB0415D1DFDFE5232EF7,,
+				15DCEACAA3372188146C548E,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		638A1DC68E43C0A57EEF0228 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2B645610CD3D8D67581A2E9D = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ADF8D10C1FBA999C12F23879 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = OfflineMusic/OfflineMusic.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OfflineMusic/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.OfflineMusic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6791BF1F1E8A3A0981023556 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = OfflineMusic/OfflineMusic.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OfflineMusic/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.OfflineMusic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01076EBF22530E406F54B419 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				638A1DC68E43C0A57EEF0228,
+				2B645610CD3D8D67581A2E9D,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9150498069B5DCF7272312D9 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADF8D10C1FBA999C12F23879,
+				6791BF1F1E8A3A0981023556,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}
